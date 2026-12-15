@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AdMixerMediationBinary",
-            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Mediation-SPM/releases/download/2.6.1/AdMixerMediation2.6.1.xcframework.zip",
-            checksum: "b5f7e7534c39d34c0d67bfe9c03521e27ec103f9ffdf125338b2eef94914dab2"
+            url: "https://github.com/Nasmedia-Tech/iOS-SSP-Mediation-SPM/releases/download/2.7.0/AdMixerMediation2.7.0.xcframework.zip",
+            checksum: "eb16e9d8f372486ec0d9badd8cf44656ebfec1608a8683387a16236408a53cef"
         ),
         .target(
             name: "iOS_SSP_Mediation_SPM",
