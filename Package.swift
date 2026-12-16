@@ -9,7 +9,7 @@ let package = Package(
             targets: ["iOS_SSP_Mediation_SPM"]),
     ],
     dependencies: [
-        // SSP 코어 AdMixer — podspec 의 `AdMixer` 하한과 동일하게 유지한다 (release.sh 가 코어 배포 시 from 을 동기화, iOS-AdMixerMediation#239)
+        // nap mx Core(AdMixer) 최소 버전
         .package(
             url: "https://github.com/Nasmedia-Tech/iOS-SSP-SPM.git",
             from: "1.5.1"
